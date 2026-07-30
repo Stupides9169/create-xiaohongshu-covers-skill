@@ -1,0 +1,4 @@
+interface:
+  display_name: "小红书双封面生成"
+  short_description: "从选题或文章生成两版可发布、可验证的小红书 PNG 封面"
+  default_prompt: "Use $create-xiaohongshu-covers to turn this topic or article into two verified Xiaohongshu cover PNGs."
